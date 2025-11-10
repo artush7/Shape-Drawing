@@ -28,11 +28,11 @@ geometric shapes (lines, triangles, rectangles, squares) on a canvas widget.
 
 # Example Commands
 
-create_rectangle -name {rect} -coord_1 {-30,-20} -coord_2 {-30,-40} -coord_3 {-70,-40} -coord_4 {-70,-20}
-create_square -name {square} -coord_1 {30,20} -coord_2 {30,40} -coord_3 {50,40} -coord_4 {50,20}
-create_line -name {line} -coord_1 {70,-30} -coord_2 {90,-10}
-connect -object_name_1 {square} -object_name_2 {triangle}
-execute_file -file_path {my_commands.txt}
+- create_rectangle -name {rect} -coord_1 {-30,-20} -coord_2 {-30,-40} -coord_3 {-70,-40} -coord_4 {-70,-20}
+- create_square -name {square} -coord_1 {30,20} -coord_2 {30,40} -coord_3 {50,40} -coord_4 {50,20}
+- create_line -name {line} -coord_1 {70,-30} -coord_2 {90,-10}
+- connect -object_name_1 {square} -object_name_2 {triangle}
+- execute_file -file_path {my_commands.txt}
 
 # Known Issues
 
