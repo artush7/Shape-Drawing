@@ -12,7 +12,7 @@ geometric shapes (lines, triangles, rectangles, squares) on a canvas widget.
 
 # How to Compile and Run
 
-0. Clone the repository to your local machine, Run `git clone <repository_url>`.
+0. Clone the repository to your local machine, Run `(https://github.com/artush7/Shape-Drawing)`.
 
 1. Open a terminal and go to the project directory.
 2. If a Makefile does not exist, Run `qmake` or `qmake project.pro` to generate the Makefile.
