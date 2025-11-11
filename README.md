@@ -8,11 +8,11 @@ geometric shapes (lines, triangles, rectangles, squares) on a canvas widget.
 - Qt (with `qmake`)
 - g++ (C++17 or newer)
 - make
-- POSIX environment (Linux, macOS, MSYS2, or WSL on Windows)
+- POSIX environment (Linux, macOS,or WSL on Windows)
 
 # How to Compile and Run
 
-0. Clone the repository to your local machine, Run `(https://github.com/artush7/Shape-Drawing)`.
+0. Clone the repository to your local machine, Run `(git clone https://github.com/artush7/Shape-Drawing)`.
 
 1. Open a terminal and go to the project directory.
 2. If a Makefile does not exist, Run `qmake` or `qmake project.pro` to generate the Makefile.
